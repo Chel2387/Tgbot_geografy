@@ -11,8 +11,8 @@ def handle_start(message):
 @bot.message_handler(commands=['help'])
 def handle_help(message):
     bot.send_message(message.chat.id, '''Доступные команды:
-    /show_city - показывает определённый город
-    /remember_city - сохраняет города
+    /show_city <city_name> - показывает определённый город
+    /remember_city <city_name> - сохраняет города
     /show_my_cities - показывает все города
     ''')
     # Допиши команды бота
